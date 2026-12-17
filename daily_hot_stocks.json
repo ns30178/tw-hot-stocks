@@ -1,6 +1,29 @@
 {
-    "update_time": "2026-12-16 18:01:12",
+    "update_time": "2026-12-17 18:01:03",
     "latest_data": {
+        "update_date": "2026-12-17",
+        "original_strategy": [
+            {
+                "交易所": "TWSE",
+                "股票代號": "2254",
+                "股票名稱": "巨鎧精密-創",
+                "產業分類": "汽車",
+                "個股熱度": "108.7%",
+                "現價": 131.0,
+                "單日漲跌幅(%)": 1.16,
+                "乖離率(%)": 11.68,
+                "營收YoY(%)": -91.4,
+                "外資買賣(張)": 216,
+                "投信買賣(張)": 0,
+                "進榜天數": 5,
+                "情緒分析": "利多 (3)",
+                "新聞連結": "https://tw.stock.yahoo.com/quote/2254/news"
+            }
+        ],
+        "ai_strategy": [],
+        "intersection": []
+    },
+    "previous_data": {
         "update_date": "2026-12-16",
         "original_strategy": [
             {
@@ -71,51 +94,12 @@
         "ai_strategy": [],
         "intersection": []
     },
-    "previous_data": {
-        "update_date": "2026-12-14",
-        "original_strategy": [
-            {
-                "交易所": "TWSE",
-                "股票代號": "2254",
-                "股票名稱": "巨鎧精密-創",
-                "產業分類": "汽車",
-                "個股熱度": "94.4%",
-                "現價": 127.5,
-                "單日漲跌幅(%)": 2.41,
-                "乖離率(%)": 11.48,
-                "營收YoY(%)": -91.4,
-                "外資買賣(張)": 688,
-                "投信買賣(張)": 0,
-                "進榜天數": 3,
-                "情緒分析": "利多 (4)",
-                "新聞連結": "https://tw.stock.yahoo.com/quote/2254/news"
-            },
-            {
-                "交易所": "TWSE",
-                "股票代號": "6782",
-                "股票名稱": "視陽",
-                "產業分類": "生技",
-                "個股熱度": "73.6%",
-                "現價": 343.0,
-                "單日漲跌幅(%)": 1.63,
-                "乖離率(%)": 10.97,
-                "營收YoY(%)": 28.3,
-                "外資買賣(張)": 89,
-                "投信買賣(張)": 0,
-                "進榜天數": 1,
-                "情緒分析": "利多 (5)",
-                "新聞連結": "https://tw.stock.yahoo.com/quote/6782/news"
-            }
-        ],
-        "ai_strategy": [],
-        "intersection": []
-    },
     "performance_stats": {
         "飆股策略": {
             "5日": {
                 "count": 9,
-                "win_rate": 44.4,
-                "avg_return": 6.78,
+                "win_rate": 77.8,
+                "avg_return": 9.12,
                 "details": [
                     {
                         "code": "6590",
@@ -124,7 +108,7 @@
                         "industry": "櫃資訊服務",
                         "entry_date": "2026-12-08",
                         "entry_price": 128.0,
-                        "return": 39.0625
+                        "return": 46.09375
                     },
                     {
                         "code": "4198",
@@ -133,43 +117,16 @@
                         "industry": "櫃生技",
                         "entry_date": "2026-12-08",
                         "entry_price": 52.9,
-                        "return": 31.758028257546673
+                        "return": 44.80150940287542
                     },
                     {
                         "code": "2254",
                         "name": "巨鎧精密-創",
                         "exchange": "TWSE",
                         "industry": "汽車",
-                        "entry_date": "2026-12-07",
-                        "entry_price": 114.5,
-                        "return": 13.100436681222707
-                    },
-                    {
-                        "code": "6782",
-                        "name": "視陽",
-                        "exchange": "TWSE",
-                        "industry": "生技",
                         "entry_date": "2026-12-08",
-                        "entry_price": 327.0,
-                        "return": 2.599388379204893
-                    },
-                    {
-                        "code": "6199",
-                        "name": "天品",
-                        "exchange": "TPEX",
-                        "industry": "櫃其他",
-                        "entry_date": "2026-12-10",
-                        "entry_price": 183.0,
-                        "return": -0.273224043715847
-                    },
-                    {
-                        "code": "7714",
-                        "name": "創泓科技",
-                        "exchange": "TPEX",
-                        "industry": "櫃電子商務",
-                        "entry_date": "2026-12-10",
-                        "entry_price": 207.0,
-                        "return": -1.2077294685990339
+                        "entry_price": 120.0,
+                        "return": 9.166666666666666
                     },
                     {
                         "code": "6690",
@@ -178,16 +135,34 @@
                         "industry": "櫃電子商務",
                         "entry_date": "2026-12-10",
                         "entry_price": 325.0,
-                        "return": -2.923076923076923
+                        "return": 6.769230769230769
                     },
                     {
-                        "code": "6957",
-                        "name": "裕慶-KY",
+                        "code": "6782",
+                        "name": "視陽",
                         "exchange": "TWSE",
-                        "industry": "其他",
-                        "entry_date": "2026-12-09",
-                        "entry_price": 528.0,
-                        "return": -6.0606060606060606
+                        "industry": "生技",
+                        "entry_date": "2026-12-08",
+                        "entry_price": 327.0,
+                        "return": 3.9755351681957185
+                    },
+                    {
+                        "code": "7714",
+                        "name": "創泓科技",
+                        "exchange": "TPEX",
+                        "industry": "櫃電子商務",
+                        "entry_date": "2026-12-10",
+                        "entry_price": 207.0,
+                        "return": 0.7246376811594203
+                    },
+                    {
+                        "code": "6199",
+                        "name": "天品",
+                        "exchange": "TPEX",
+                        "industry": "櫃其他",
+                        "entry_date": "2026-12-10",
+                        "entry_price": 183.0,
+                        "return": 0.546448087431694
                     },
                     {
                         "code": "3285",
@@ -196,6 +171,15 @@
                         "industry": "櫃其他電子",
                         "entry_date": "2026-12-08",
                         "entry_price": 63.5,
+                        "return": -15.0
+                    },
+                    {
+                        "code": "6957",
+                        "name": "裕慶-KY",
+                        "exchange": "TWSE",
+                        "industry": "其他",
+                        "entry_date": "2026-12-09",
+                        "entry_price": 528.0,
                         "return": -15.0
                     }
                 ],
@@ -207,7 +191,7 @@
                         "industry": "櫃資訊服務",
                         "entry_date": "2026-12-08",
                         "entry_price": 128.0,
-                        "return": 39.0625
+                        "return": 46.09375
                     },
                     {
                         "code": "4198",
@@ -216,16 +200,16 @@
                         "industry": "櫃生技",
                         "entry_date": "2026-12-08",
                         "entry_price": 52.9,
-                        "return": 31.758028257546673
+                        "return": 44.80150940287542
                     },
                     {
                         "code": "2254",
                         "name": "巨鎧精密-創",
                         "exchange": "TWSE",
                         "industry": "汽車",
-                        "entry_date": "2026-12-07",
-                        "entry_price": 114.5,
-                        "return": 13.100436681222707
+                        "entry_date": "2026-12-08",
+                        "entry_price": 120.0,
+                        "return": 9.166666666666666
                     }
                 ],
                 "bottom_3": [
@@ -245,23 +229,23 @@
                         "industry": "其他",
                         "entry_date": "2026-12-09",
                         "entry_price": 528.0,
-                        "return": -6.0606060606060606
+                        "return": -15.0
                     },
                     {
-                        "code": "6690",
-                        "name": "安碁資訊",
+                        "code": "6199",
+                        "name": "天品",
                         "exchange": "TPEX",
-                        "industry": "櫃電子商務",
+                        "industry": "櫃其他",
                         "entry_date": "2026-12-10",
-                        "entry_price": 325.0,
-                        "return": -2.923076923076923
+                        "entry_price": 183.0,
+                        "return": 0.546448087431694
                     }
                 ]
             },
             "10日": {
                 "count": 12,
                 "win_rate": 58.3,
-                "avg_return": 11.54,
+                "avg_return": 15.49,
                 "details": [
                     {
                         "code": "6590",
@@ -270,7 +254,7 @@
                         "industry": "櫃資訊服務",
                         "entry_date": "2026-12-01",
                         "entry_price": 93.2,
-                        "return": 90.98712446351931
+                        "return": 100.64377682403433
                     },
                     {
                         "code": "6614",
@@ -279,7 +263,7 @@
                         "industry": "數位雲端",
                         "entry_date": "2026-11-30",
                         "entry_price": 48.6,
-                        "return": 52.674890840004494
+                        "return": 67.9012314282327
                     },
                     {
                         "code": "6690",
@@ -288,16 +272,7 @@
                         "industry": "櫃電子商務",
                         "entry_date": "2026-12-03",
                         "entry_price": 255.0,
-                        "return": 23.72549019607843
-                    },
-                    {
-                        "code": "2254",
-                        "name": "巨鎧精密-創",
-                        "exchange": "TWSE",
-                        "industry": "汽車",
-                        "entry_date": "2026-11-30",
-                        "entry_price": 111.5,
-                        "return": 16.143497757847534
+                        "return": 36.07843137254902
                     },
                     {
                         "code": "7765",
@@ -306,16 +281,16 @@
                         "industry": "數位雲端",
                         "entry_date": "2026-12-04",
                         "entry_price": 405.5,
-                        "return": 13.686806411837239
+                        "return": 25.030826140567203
                     },
                     {
-                        "code": "6782",
-                        "name": "視陽",
+                        "code": "2254",
+                        "name": "巨鎧精密-創",
                         "exchange": "TWSE",
-                        "industry": "生技",
-                        "entry_date": "2026-12-01",
-                        "entry_price": 327.0,
-                        "return": 2.599388379204893
+                        "industry": "汽車",
+                        "entry_date": "2026-11-30",
+                        "entry_price": 111.5,
+                        "return": 17.48878923766816
                     },
                     {
                         "code": "6150",
@@ -324,16 +299,16 @@
                         "industry": "櫃電腦週邊",
                         "entry_date": "2026-12-03",
                         "entry_price": 82.9,
-                        "return": 2.2919216547138803
+                        "return": 9.770808202653793
                     },
                     {
-                        "code": "6870",
-                        "name": "騰雲",
-                        "exchange": "TPEX",
-                        "industry": "櫃電子商務",
+                        "code": "6782",
+                        "name": "視陽",
+                        "exchange": "TWSE",
+                        "industry": "生技",
                         "entry_date": "2026-12-01",
-                        "entry_price": 551.0,
-                        "return": -3.6297640653357535
+                        "entry_price": 327.0,
+                        "return": 3.9755351681957185
                     },
                     {
                         "code": "3285",
@@ -342,6 +317,15 @@
                         "industry": "櫃其他電子",
                         "entry_date": "2026-12-01",
                         "entry_price": 61.3,
+                        "return": -15.0
+                    },
+                    {
+                        "code": "6870",
+                        "name": "騰雲",
+                        "exchange": "TPEX",
+                        "industry": "櫃電子商務",
+                        "entry_date": "2026-12-01",
+                        "entry_price": 551.0,
                         "return": -15.0
                     },
                     {
@@ -380,7 +364,7 @@
                         "industry": "櫃資訊服務",
                         "entry_date": "2026-12-01",
                         "entry_price": 93.2,
-                        "return": 90.98712446351931
+                        "return": 100.64377682403433
                     },
                     {
                         "code": "6614",
@@ -389,7 +373,7 @@
                         "industry": "數位雲端",
                         "entry_date": "2026-11-30",
                         "entry_price": 48.6,
-                        "return": 52.674890840004494
+                        "return": 67.9012314282327
                     },
                     {
                         "code": "6690",
@@ -398,7 +382,7 @@
                         "industry": "櫃電子商務",
                         "entry_date": "2026-12-03",
                         "entry_price": 255.0,
-                        "return": 23.72549019607843
+                        "return": 36.07843137254902
                     }
                 ],
                 "bottom_3": [
@@ -412,6 +396,15 @@
                         "return": -15.0
                     },
                     {
+                        "code": "6870",
+                        "name": "騰雲",
+                        "exchange": "TPEX",
+                        "industry": "櫃電子商務",
+                        "entry_date": "2026-12-01",
+                        "entry_price": 551.0,
+                        "return": -15.0
+                    },
+                    {
                         "code": "6925",
                         "name": "意藍",
                         "exchange": "TPEX",
@@ -419,22 +412,13 @@
                         "entry_date": "2026-12-02",
                         "entry_price": 141.5,
                         "return": -15.0
-                    },
-                    {
-                        "code": "6416",
-                        "name": "瑞祺電通",
-                        "exchange": "TWSE",
-                        "industry": "通訊網路",
-                        "entry_date": "2026-12-04",
-                        "entry_price": 134.0,
-                        "return": -15.0
                     }
                 ]
             },
             "20日": {
                 "count": 167,
-                "win_rate": 14.4,
-                "avg_return": -4.27,
+                "win_rate": 15.6,
+                "avg_return": -3.16,
                 "details": [
                     {
                         "code": "2033",
@@ -443,16 +427,7 @@
                         "industry": "鋼鐵",
                         "entry_date": "2026-08-10",
                         "entry_price": 18.7,
-                        "return": 270.5882516136781
-                    },
-                    {
-                        "code": "2221",
-                        "name": "大甲",
-                        "exchange": "TPEX",
-                        "industry": "櫃其他",
-                        "entry_date": "2026-07-15",
-                        "entry_price": 53.1,
-                        "return": 157.06214689265536
+                        "return": 293.048128342246
                     },
                     {
                         "code": "6590",
@@ -461,7 +436,16 @@
                         "industry": "櫃資訊服務",
                         "entry_date": "2026-10-15",
                         "entry_price": 72.0,
-                        "return": 147.22222222222223
+                        "return": 159.72222222222223
+                    },
+                    {
+                        "code": "2221",
+                        "name": "大甲",
+                        "exchange": "TPEX",
+                        "industry": "櫃其他",
+                        "entry_date": "2026-07-15",
+                        "entry_price": 53.1,
+                        "return": 158.00376647834275
                     },
                     {
                         "code": "6957",
@@ -470,7 +454,7 @@
                         "industry": "其他",
                         "entry_date": "2026-07-14",
                         "entry_price": 230.0,
-                        "return": 115.65217391304347
+                        "return": 94.1304347826087
                     },
                     {
                         "code": "2471",
@@ -479,7 +463,7 @@
                         "industry": "資訊服務",
                         "entry_date": "2026-09-16",
                         "entry_price": 51.9,
-                        "return": 94.60500963391138
+                        "return": 91.13679566135296
                     },
                     {
                         "code": "7767",
@@ -488,7 +472,7 @@
                         "industry": "櫃資訊服務",
                         "entry_date": "2026-11-03",
                         "entry_price": 53.1,
-                        "return": 71.56308563864611
+                        "return": 88.32391713747646
                     },
                     {
                         "code": "7765",
@@ -497,7 +481,7 @@
                         "industry": "數位雲端",
                         "entry_date": "2026-11-13",
                         "entry_price": 269.5,
-                        "return": 71.05751391465677
+                        "return": 88.12615955473099
                     },
                     {
                         "code": "6690",
@@ -506,7 +490,7 @@
                         "industry": "櫃電子商務",
                         "entry_date": "2026-10-22",
                         "entry_price": 189.0,
-                        "return": 66.93121693121694
+                        "return": 83.5978835978836
                     },
                     {
                         "code": "6416",
@@ -515,7 +499,7 @@
                         "industry": "通訊網路",
                         "entry_date": "2026-07-08",
                         "entry_price": 97.2,
-                        "return": 51.23456790123456
+                        "return": 59.97942386831275
                     },
                     {
                         "code": "2468",
@@ -524,7 +508,7 @@
                         "industry": "資訊服務",
                         "entry_date": "2026-09-22",
                         "entry_price": 46.85,
-                        "return": 50.90714396636539
+                        "return": 58.591255179845916
                     },
                     {
                         "code": "2254",
@@ -533,7 +517,7 @@
                         "industry": "汽車",
                         "entry_date": "2026-09-23",
                         "entry_price": 86.6,
-                        "return": 49.538106235565834
+                        "return": 51.270207852194005
                     },
                     {
                         "code": "6782",
@@ -542,7 +526,7 @@
                         "industry": "生技",
                         "entry_date": "2026-08-25",
                         "entry_price": 230.0,
-                        "return": 45.869565217391305
+                        "return": 47.82608695652174
                     },
                     {
                         "code": "6140",
@@ -551,7 +535,7 @@
                         "industry": "櫃資訊服務",
                         "entry_date": "2026-11-11",
                         "entry_price": 26.25,
-                        "return": 38.095238095238095
+                        "return": 43.047616141183035
                     },
                     {
                         "code": "6697",
@@ -560,7 +544,7 @@
                         "industry": "櫃資訊服務",
                         "entry_date": "2026-10-27",
                         "entry_price": 50.4,
-                        "return": 26.587300073532834
+                        "return": 39.08729855976408
                     },
                     {
                         "code": "6538",
@@ -569,7 +553,25 @@
                         "industry": "櫃電子零組件",
                         "entry_date": "2026-07-14",
                         "entry_price": 156.0,
-                        "return": 20.192307692307693
+                        "return": 26.602564102564102
+                    },
+                    {
+                        "code": "5209",
+                        "name": "新鼎",
+                        "exchange": "TPEX",
+                        "industry": "櫃其他",
+                        "entry_date": "2026-09-11",
+                        "entry_price": 172.5,
+                        "return": 19.420289855072465
+                    },
+                    {
+                        "code": "6708",
+                        "name": "天擎",
+                        "exchange": "TPEX",
+                        "industry": "櫃半導體",
+                        "entry_date": "2026-09-30",
+                        "entry_price": 51.7,
+                        "return": 17.988394584139257
                     },
                     {
                         "code": "4924",
@@ -581,22 +583,13 @@
                         "return": 14.827583576070852
                     },
                     {
-                        "code": "5209",
-                        "name": "新鼎",
+                        "code": "3441",
+                        "name": "聯一光",
                         "exchange": "TPEX",
-                        "industry": "櫃其他",
-                        "entry_date": "2026-09-11",
-                        "entry_price": 172.5,
-                        "return": 11.304347826086957
-                    },
-                    {
-                        "code": "6708",
-                        "name": "天擎",
-                        "exchange": "TPEX",
-                        "industry": "櫃半導體",
-                        "entry_date": "2026-09-30",
-                        "entry_price": 51.7,
-                        "return": 7.350096711798834
+                        "industry": "櫃光電",
+                        "entry_date": "2026-09-02",
+                        "entry_price": 139.5,
+                        "return": 14.336917562724013
                     },
                     {
                         "code": "5230",
@@ -605,34 +598,7 @@
                         "industry": "櫃光電",
                         "entry_date": "2026-10-08",
                         "entry_price": 25.0,
-                        "return": 7.1999969482421875
-                    },
-                    {
-                        "code": "3441",
-                        "name": "聯一光",
-                        "exchange": "TPEX",
-                        "industry": "櫃光電",
-                        "entry_date": "2026-09-02",
-                        "entry_price": 139.5,
-                        "return": 3.942652329749104
-                    },
-                    {
-                        "code": "8432",
-                        "name": "東生華",
-                        "exchange": "TPEX",
-                        "industry": "櫃生技",
-                        "entry_date": "2026-11-04",
-                        "entry_price": 60.6,
-                        "return": 2.8052792690768076
-                    },
-                    {
-                        "code": "3287",
-                        "name": "廣寰科",
-                        "exchange": "TPEX",
-                        "industry": "櫃電腦週邊",
-                        "entry_date": "2026-08-18",
-                        "entry_price": 38.5,
-                        "return": 2.207788244470373
+                        "return": 13.599998474121094
                     },
                     {
                         "code": "6933",
@@ -641,7 +607,7 @@
                         "industry": "電腦週邊",
                         "entry_date": "2026-08-27",
                         "entry_price": 236.5,
-                        "return": 1.9027484143763214
+                        "return": 12.050739957716702
                     },
                     {
                         "code": "6751",
@@ -650,25 +616,16 @@
                         "industry": "櫃資訊服務",
                         "entry_date": "2026-10-21",
                         "entry_price": 71.4,
-                        "return": 1.8207240171459127
+                        "return": 11.9047640418472
                     },
                     {
-                        "code": "4706",
-                        "name": "大恭",
+                        "code": "3287",
+                        "name": "廣寰科",
                         "exchange": "TPEX",
-                        "industry": "櫃化學",
-                        "entry_date": "2026-10-07",
-                        "entry_price": 43.15,
-                        "return": -0.3476245654692899
-                    },
-                    {
-                        "code": "6491",
-                        "name": "晶碩",
-                        "exchange": "TWSE",
-                        "industry": "生技",
-                        "entry_date": "2026-07-03",
-                        "entry_price": 372.5,
-                        "return": -1.74496644295302
+                        "industry": "櫃電腦週邊",
+                        "entry_date": "2026-08-18",
+                        "entry_price": 38.5,
+                        "return": 8.181822145140016
                     },
                     {
                         "code": "4430",
@@ -677,16 +634,52 @@
                         "industry": "櫃其他",
                         "entry_date": "2026-10-13",
                         "entry_price": 21.7,
-                        "return": -3.2258064516129004
+                        "return": 5.990783410138252
                     },
                     {
-                        "code": "6170",
-                        "name": "統振",
+                        "code": "8432",
+                        "name": "東生華",
                         "exchange": "TPEX",
-                        "industry": "櫃通訊網路",
-                        "entry_date": "2026-10-29",
-                        "entry_price": 51.5,
-                        "return": -4.854368932038835
+                        "industry": "櫃生技",
+                        "entry_date": "2026-11-04",
+                        "entry_price": 60.6,
+                        "return": 4.125410023302132
+                    },
+                    {
+                        "code": "6491",
+                        "name": "晶碩",
+                        "exchange": "TWSE",
+                        "industry": "生技",
+                        "entry_date": "2026-07-03",
+                        "entry_price": 372.5,
+                        "return": 0.1342281879194631
+                    },
+                    {
+                        "code": "4706",
+                        "name": "大恭",
+                        "exchange": "TPEX",
+                        "industry": "櫃化學",
+                        "entry_date": "2026-10-07",
+                        "entry_price": 43.15,
+                        "return": -0.695252667158528
+                    },
+                    {
+                        "code": "3356",
+                        "name": "奇偶",
+                        "exchange": "TWSE",
+                        "industry": "光電",
+                        "entry_date": "2026-08-13",
+                        "entry_price": 62.9,
+                        "return": -4.133546522956203
+                    },
+                    {
+                        "code": "2727",
+                        "name": "王品",
+                        "exchange": "TWSE",
+                        "industry": "觀光餐旅",
+                        "entry_date": "2026-07-30",
+                        "entry_price": 232.0,
+                        "return": -4.741379310344827
                     },
                     {
                         "code": "6486",
@@ -698,13 +691,13 @@
                         "return": -4.988123515439433
                     },
                     {
-                        "code": "2727",
-                        "name": "王品",
-                        "exchange": "TWSE",
-                        "industry": "觀光餐旅",
-                        "entry_date": "2026-07-30",
-                        "entry_price": 232.0,
-                        "return": -5.172413793103448
+                        "code": "6170",
+                        "name": "統振",
+                        "exchange": "TPEX",
+                        "industry": "櫃通訊網路",
+                        "entry_date": "2026-10-29",
+                        "entry_price": 51.5,
+                        "return": -5.145634030832827
                     },
                     {
                         "code": "1742",
@@ -722,16 +715,7 @@
                         "industry": "電腦週邊",
                         "entry_date": "2026-08-28",
                         "entry_price": 14.1,
-                        "return": -8.15602972152385
-                    },
-                    {
-                        "code": "3356",
-                        "name": "奇偶",
-                        "exchange": "TWSE",
-                        "industry": "光電",
-                        "entry_date": "2026-08-13",
-                        "entry_price": 62.9,
-                        "return": -9.220988117454539
+                        "return": -7.446807157908769
                     },
                     {
                         "code": "8462",
@@ -740,7 +724,7 @@
                         "industry": "運動休閒",
                         "entry_date": "2026-07-14",
                         "entry_price": 167.0,
-                        "return": -9.281437125748502
+                        "return": -8.682634730538922
                     },
                     {
                         "code": "5312",
@@ -749,7 +733,7 @@
                         "industry": "櫃生技",
                         "entry_date": "2026-07-24",
                         "entry_price": 100.5,
-                        "return": -10.845772662566077
+                        "return": -10.547262163304572
                     },
                     {
                         "code": "8109",
@@ -1948,16 +1932,7 @@
                         "industry": "鋼鐵",
                         "entry_date": "2026-08-10",
                         "entry_price": 18.7,
-                        "return": 270.5882516136781
-                    },
-                    {
-                        "code": "2221",
-                        "name": "大甲",
-                        "exchange": "TPEX",
-                        "industry": "櫃其他",
-                        "entry_date": "2026-07-15",
-                        "entry_price": 53.1,
-                        "return": 157.06214689265536
+                        "return": 293.048128342246
                     },
                     {
                         "code": "6590",
@@ -1966,7 +1941,16 @@
                         "industry": "櫃資訊服務",
                         "entry_date": "2026-10-15",
                         "entry_price": 72.0,
-                        "return": 147.22222222222223
+                        "return": 159.72222222222223
+                    },
+                    {
+                        "code": "2221",
+                        "name": "大甲",
+                        "exchange": "TPEX",
+                        "industry": "櫃其他",
+                        "entry_date": "2026-07-15",
+                        "entry_price": 53.1,
+                        "return": 158.00376647834275
                     }
                 ],
                 "bottom_3": [
@@ -2003,8 +1987,8 @@
         "AI選股策略": {
             "5日": {
                 "count": 4,
-                "win_rate": 75.0,
-                "avg_return": 2.02,
+                "win_rate": 100.0,
+                "avg_return": 6.03,
                 "details": [
                     {
                         "code": "6245",
@@ -2013,7 +1997,7 @@
                         "industry": "櫃通訊網路",
                         "entry_date": "2026-12-08",
                         "entry_price": 113.0,
-                        "return": 5.3097345132743365
+                        "return": 13.274336283185843
                     },
                     {
                         "code": "4105",
@@ -2022,7 +2006,7 @@
                         "industry": "櫃生技",
                         "entry_date": "2026-12-10",
                         "entry_price": 84.8,
-                        "return": 2.712262351557897
+                        "return": 5.070752917595633
                     },
                     {
                         "code": "1232",
@@ -2031,7 +2015,7 @@
                         "industry": "食品",
                         "entry_date": "2026-12-10",
                         "entry_price": 172.0,
-                        "return": 1.744186046511628
+                        "return": 3.77906976744186
                     },
                     {
                         "code": "6743",
@@ -2040,7 +2024,7 @@
                         "industry": "其他電子",
                         "entry_date": "2026-12-11",
                         "entry_price": 35.3,
-                        "return": -1.699714552579445
+                        "return": 1.9830028328611982
                     }
                 ],
                 "top_3": [
@@ -2051,7 +2035,7 @@
                         "industry": "櫃通訊網路",
                         "entry_date": "2026-12-08",
                         "entry_price": 113.0,
-                        "return": 5.3097345132743365
+                        "return": 13.274336283185843
                     },
                     {
                         "code": "4105",
@@ -2060,7 +2044,7 @@
                         "industry": "櫃生技",
                         "entry_date": "2026-12-10",
                         "entry_price": 84.8,
-                        "return": 2.712262351557897
+                        "return": 5.070752917595633
                     },
                     {
                         "code": "1232",
@@ -2069,7 +2053,7 @@
                         "industry": "食品",
                         "entry_date": "2026-12-10",
                         "entry_price": 172.0,
-                        "return": 1.744186046511628
+                        "return": 3.77906976744186
                     }
                 ],
                 "bottom_3": [
@@ -2080,7 +2064,7 @@
                         "industry": "其他電子",
                         "entry_date": "2026-12-11",
                         "entry_price": 35.3,
-                        "return": -1.699714552579445
+                        "return": 1.9830028328611982
                     },
                     {
                         "code": "1232",
@@ -2089,7 +2073,7 @@
                         "industry": "食品",
                         "entry_date": "2026-12-10",
                         "entry_price": 172.0,
-                        "return": 1.744186046511628
+                        "return": 3.77906976744186
                     },
                     {
                         "code": "4105",
@@ -2098,15 +2082,24 @@
                         "industry": "櫃生技",
                         "entry_date": "2026-12-10",
                         "entry_price": 84.8,
-                        "return": 2.712262351557897
+                        "return": 5.070752917595633
                     }
                 ]
             },
             "10日": {
-                "count": 6,
-                "win_rate": 16.7,
-                "avg_return": -4.82,
+                "count": 5,
+                "win_rate": 60.0,
+                "avg_return": -3.05,
                 "details": [
+                    {
+                        "code": "4916",
+                        "name": "事欣科",
+                        "exchange": "TWSE",
+                        "industry": "電腦週邊",
+                        "entry_date": "2026-11-30",
+                        "entry_price": 109.5,
+                        "return": 2.28310502283105
+                    },
                     {
                         "code": "6023",
                         "name": "元大期",
@@ -2114,7 +2107,7 @@
                         "industry": "櫃金融",
                         "entry_date": "2026-11-30",
                         "entry_price": 83.2,
-                        "return": 0.1201959756704443
+                        "return": 0.8413479878352205
                     },
                     {
                         "code": "2453",
@@ -2123,16 +2116,7 @@
                         "industry": "資訊服務",
                         "entry_date": "2026-12-01",
                         "entry_price": 65.0,
-                        "return": -2.923079270582933
-                    },
-                    {
-                        "code": "6596",
-                        "name": "寬宏藝術",
-                        "exchange": "TPEX",
-                        "industry": "櫃文化創意",
-                        "entry_date": "2026-11-27",
-                        "entry_price": 95.6,
-                        "return": -3.0334759955625596
+                        "return": 0.615386962890625
                     },
                     {
                         "code": "9949",
@@ -2142,15 +2126,6 @@
                         "entry_date": "2026-12-03",
                         "entry_price": 25.05,
                         "return": -3.9920190137303546
-                    },
-                    {
-                        "code": "4916",
-                        "name": "事欣科",
-                        "exchange": "TWSE",
-                        "industry": "電腦週邊",
-                        "entry_date": "2026-11-30",
-                        "entry_price": 109.5,
-                        "return": -4.10958904109589
                     },
                     {
                         "code": "5212",
@@ -2164,13 +2139,22 @@
                 ],
                 "top_3": [
                     {
+                        "code": "4916",
+                        "name": "事欣科",
+                        "exchange": "TWSE",
+                        "industry": "電腦週邊",
+                        "entry_date": "2026-11-30",
+                        "entry_price": 109.5,
+                        "return": 2.28310502283105
+                    },
+                    {
                         "code": "6023",
                         "name": "元大期",
                         "exchange": "TPEX",
                         "industry": "櫃金融",
                         "entry_date": "2026-11-30",
                         "entry_price": 83.2,
-                        "return": 0.1201959756704443
+                        "return": 0.8413479878352205
                     },
                     {
                         "code": "2453",
@@ -2179,16 +2163,7 @@
                         "industry": "資訊服務",
                         "entry_date": "2026-12-01",
                         "entry_price": 65.0,
-                        "return": -2.923079270582933
-                    },
-                    {
-                        "code": "6596",
-                        "name": "寬宏藝術",
-                        "exchange": "TPEX",
-                        "industry": "櫃文化創意",
-                        "entry_date": "2026-11-27",
-                        "entry_price": 95.6,
-                        "return": -3.0334759955625596
+                        "return": 0.615386962890625
                     }
                 ],
                 "bottom_3": [
@@ -2202,15 +2177,6 @@
                         "return": -15.0
                     },
                     {
-                        "code": "4916",
-                        "name": "事欣科",
-                        "exchange": "TWSE",
-                        "industry": "電腦週邊",
-                        "entry_date": "2026-11-30",
-                        "entry_price": 109.5,
-                        "return": -4.10958904109589
-                    },
-                    {
                         "code": "9949",
                         "name": "琉園",
                         "exchange": "TPEX",
@@ -2218,13 +2184,22 @@
                         "entry_date": "2026-12-03",
                         "entry_price": 25.05,
                         "return": -3.9920190137303546
+                    },
+                    {
+                        "code": "2453",
+                        "name": "凌群",
+                        "exchange": "TWSE",
+                        "industry": "資訊服務",
+                        "entry_date": "2026-12-01",
+                        "entry_price": 65.0,
+                        "return": 0.615386962890625
                     }
                 ]
             },
             "20日": {
-                "count": 428,
-                "win_rate": 10.0,
-                "avg_return": -9.32,
+                "count": 429,
+                "win_rate": 10.3,
+                "avg_return": -8.86,
                 "details": [
                     {
                         "code": "2033",
@@ -2233,7 +2208,7 @@
                         "industry": "鋼鐵",
                         "entry_date": "2026-08-07",
                         "entry_price": 17.0,
-                        "return": 307.64707677504595
+                        "return": 332.3529411764706
                     },
                     {
                         "code": "8099",
@@ -2242,16 +2217,7 @@
                         "industry": "櫃資訊服務",
                         "entry_date": "2026-10-13",
                         "entry_price": 62.4,
-                        "return": 189.2628205128205
-                    },
-                    {
-                        "code": "2468",
-                        "name": "華經",
-                        "exchange": "TWSE",
-                        "industry": "資訊服務",
-                        "entry_date": "2026-09-11",
-                        "entry_price": 35.8,
-                        "return": 97.48602499508992
+                        "return": 190.06410256410254
                     },
                     {
                         "code": "7765",
@@ -2260,16 +2226,16 @@
                         "industry": "數位雲端",
                         "entry_date": "2026-09-14",
                         "entry_price": 240.0,
-                        "return": 92.08333333333333
+                        "return": 111.25
                     },
                     {
-                        "code": "6870",
-                        "name": "騰雲",
-                        "exchange": "TPEX",
-                        "industry": "櫃電子商務",
-                        "entry_date": "2026-09-02",
-                        "entry_price": 292.0,
-                        "return": 81.84931506849315
+                        "code": "2468",
+                        "name": "華經",
+                        "exchange": "TWSE",
+                        "industry": "資訊服務",
+                        "entry_date": "2026-09-11",
+                        "entry_price": 35.8,
+                        "return": 107.54190796580396
                     },
                     {
                         "code": "7767",
@@ -2278,7 +2244,7 @@
                         "industry": "櫃資訊服務",
                         "entry_date": "2026-11-03",
                         "entry_price": 53.1,
-                        "return": 71.56308563864611
+                        "return": 88.32391713747646
                     },
                     {
                         "code": "6782",
@@ -2287,7 +2253,7 @@
                         "industry": "生技",
                         "entry_date": "2026-08-05",
                         "entry_price": 199.0,
-                        "return": 68.5929648241206
+                        "return": 70.85427135678391
                     },
                     {
                         "code": "6416",
@@ -2296,7 +2262,7 @@
                         "industry": "通訊網路",
                         "entry_date": "2026-07-08",
                         "entry_price": 97.2,
-                        "return": 51.23456790123456
+                        "return": 59.97942386831275
                     },
                     {
                         "code": "6148",
@@ -2305,7 +2271,7 @@
                         "industry": "櫃資訊服務",
                         "entry_date": "2026-09-11",
                         "entry_price": 31.0,
-                        "return": 49.35483624858241
+                        "return": 54.3548337874874
                     },
                     {
                         "code": "6697",
@@ -2314,16 +2280,7 @@
                         "industry": "櫃資訊服務",
                         "entry_date": "2026-10-22",
                         "entry_price": 45.9,
-                        "return": 38.997819688585075
-                    },
-                    {
-                        "code": "3029",
-                        "name": "零壹",
-                        "exchange": "TWSE",
-                        "industry": "資訊服務",
-                        "entry_date": "2026-07-31",
-                        "entry_price": 109.5,
-                        "return": 37.44292237442922
+                        "return": 52.72330822248604
                     },
                     {
                         "code": "2355",
@@ -2332,16 +2289,16 @@
                         "industry": "電子零組件",
                         "entry_date": "2026-10-02",
                         "entry_price": 43.3,
-                        "return": 35.33486945524503
+                        "return": 46.420326849604876
                     },
                     {
-                        "code": "5230",
-                        "name": "雷笛克光學",
-                        "exchange": "TPEX",
-                        "industry": "櫃光電",
-                        "entry_date": "2026-09-18",
-                        "entry_price": 20.55,
-                        "return": 30.413621591535506
+                        "code": "3029",
+                        "name": "零壹",
+                        "exchange": "TWSE",
+                        "industry": "資訊服務",
+                        "entry_date": "2026-07-31",
+                        "entry_price": 109.5,
+                        "return": 45.662100456621005
                     },
                     {
                         "code": "6708",
@@ -2350,16 +2307,7 @@
                         "industry": "櫃半導體",
                         "entry_date": "2026-09-24",
                         "entry_price": 42.8,
-                        "return": 29.672897196261687
-                    },
-                    {
-                        "code": "1416",
-                        "name": "廣豐",
-                        "exchange": "TWSE",
-                        "industry": "其他",
-                        "entry_date": "2026-08-07",
-                        "entry_price": 11.0,
-                        "return": 29.545454545454547
+                        "return": 42.52336448598132
                     },
                     {
                         "code": "1477",
@@ -2368,7 +2316,25 @@
                         "industry": "紡織",
                         "entry_date": "2026-11-05",
                         "entry_price": 214.5,
-                        "return": 28.671328671328673
+                        "return": 38.6946386946387
+                    },
+                    {
+                        "code": "5230",
+                        "name": "雷笛克光學",
+                        "exchange": "TPEX",
+                        "industry": "櫃光電",
+                        "entry_date": "2026-09-18",
+                        "entry_price": 20.55,
+                        "return": 38.19951152569476
+                    },
+                    {
+                        "code": "1416",
+                        "name": "廣豐",
+                        "exchange": "TWSE",
+                        "industry": "其他",
+                        "entry_date": "2026-08-07",
+                        "entry_price": 11.0,
+                        "return": 35.9090891751376
                     },
                     {
                         "code": "4563",
@@ -2377,16 +2343,7 @@
                         "industry": "櫃電機",
                         "entry_date": "2026-09-01",
                         "entry_price": 44.75,
-                        "return": 25.586593883663582
-                    },
-                    {
-                        "code": "2069",
-                        "name": "運錩",
-                        "exchange": "TWSE",
-                        "industry": "鋼鐵",
-                        "entry_date": "2026-08-06",
-                        "entry_price": 19.4,
-                        "return": 20.876292592471415
+                        "return": 32.960893854748605
                     },
                     {
                         "code": "6922",
@@ -2395,16 +2352,7 @@
                         "industry": "櫃電腦週邊",
                         "entry_date": "2026-07-21",
                         "entry_price": 182.5,
-                        "return": 18.356164383561644
-                    },
-                    {
-                        "code": "3701",
-                        "name": "大眾控",
-                        "exchange": "TWSE",
-                        "industry": "電腦週邊",
-                        "entry_date": "2026-09-30",
-                        "entry_price": 45.9,
-                        "return": 15.250547986664287
+                        "return": 28.21917808219178
                     },
                     {
                         "code": "2465",
@@ -2413,25 +2361,7 @@
                         "industry": "電腦週邊",
                         "entry_date": "2026-07-08",
                         "entry_price": 81.4,
-                        "return": 14.864864864864858
-                    },
-                    {
-                        "code": "2413",
-                        "name": "環科",
-                        "exchange": "TWSE",
-                        "industry": "電子零組件",
-                        "entry_date": "2026-09-04",
-                        "entry_price": 45.8,
-                        "return": 14.847158240439077
-                    },
-                    {
-                        "code": "2480",
-                        "name": "敦陽科",
-                        "exchange": "TWSE",
-                        "industry": "資訊服務",
-                        "entry_date": "2026-08-13",
-                        "entry_price": 161.0,
-                        "return": 14.596273291925465
+                        "return": 25.921375921375912
                     },
                     {
                         "code": "8089",
@@ -2440,7 +2370,34 @@
                         "industry": "櫃通訊網路",
                         "entry_date": "2026-09-21",
                         "entry_price": 19.95,
-                        "return": 14.536342764259286
+                        "return": 23.30827258882069
+                    },
+                    {
+                        "code": "2069",
+                        "name": "運錩",
+                        "exchange": "TWSE",
+                        "industry": "鋼鐵",
+                        "entry_date": "2026-08-06",
+                        "entry_price": 19.4,
+                        "return": 23.195874322321007
+                    },
+                    {
+                        "code": "3701",
+                        "name": "大眾控",
+                        "exchange": "TWSE",
+                        "industry": "電腦週邊",
+                        "entry_date": "2026-09-30",
+                        "entry_price": 45.9,
+                        "return": 19.17211495193781
+                    },
+                    {
+                        "code": "2480",
+                        "name": "敦陽科",
+                        "exchange": "TWSE",
+                        "industry": "資訊服務",
+                        "entry_date": "2026-08-13",
+                        "entry_price": 161.0,
+                        "return": 18.633540372670808
                     },
                     {
                         "code": "2453",
@@ -2449,70 +2406,7 @@
                         "industry": "資訊服務",
                         "entry_date": "2026-09-14",
                         "entry_price": 55.3,
-                        "return": 14.10487970003815
-                    },
-                    {
-                        "code": "1476",
-                        "name": "儒鴻",
-                        "exchange": "TWSE",
-                        "industry": "紡織",
-                        "entry_date": "2026-07-07",
-                        "entry_price": 340.5,
-                        "return": 13.509544787077827
-                    },
-                    {
-                        "code": "6885",
-                        "name": "全福生技",
-                        "exchange": "TWSE",
-                        "industry": "生技",
-                        "entry_date": "2026-08-26",
-                        "entry_price": 22.95,
-                        "return": 12.636167239519509
-                    },
-                    {
-                        "code": "6152",
-                        "name": "百一",
-                        "exchange": "TWSE",
-                        "industry": "通訊網路",
-                        "entry_date": "2026-09-09",
-                        "entry_price": 14.75,
-                        "return": 11.864406779661017
-                    },
-                    {
-                        "code": "5516",
-                        "name": "雙喜",
-                        "exchange": "TPEX",
-                        "industry": "櫃營建",
-                        "entry_date": "2026-08-03",
-                        "entry_price": 11.9,
-                        "return": 10.504198475044312
-                    },
-                    {
-                        "code": "2597",
-                        "name": "潤弘",
-                        "exchange": "TWSE",
-                        "industry": "營建",
-                        "entry_date": "2026-09-09",
-                        "entry_price": 175.0,
-                        "return": 8.571428571428571
-                    },
-                    {
-                        "code": "4105",
-                        "name": "東洋",
-                        "exchange": "TPEX",
-                        "industry": "櫃生技",
-                        "entry_date": "2026-10-07",
-                        "entry_price": 80.3,
-                        "return": 8.468242184459648
-                    },
-                    {
-                        "code": "1232",
-                        "name": "大統益",
-                        "exchange": "TWSE",
-                        "industry": "食品",
-                        "entry_date": "2026-07-16",
-                        "entry_price": 162.0,
-                        "return": 8.024691358024691
+                        "return": 18.264017225820815
                     },
                     {
                         "code": "4430",
@@ -2521,34 +2415,79 @@
                         "industry": "櫃其他",
                         "entry_date": "2026-10-08",
                         "entry_price": 19.55,
-                        "return": 7.416879795396415
+                        "return": 17.647058823529406
                     },
                     {
-                        "code": "6561",
-                        "name": "是方",
-                        "exchange": "TPEX",
-                        "industry": "櫃通訊網路",
-                        "entry_date": "2026-10-29",
-                        "entry_price": 341.0,
-                        "return": 5.131964809384164
-                    },
-                    {
-                        "code": "1323",
-                        "name": "永裕",
+                        "code": "1476",
+                        "name": "儒鴻",
                         "exchange": "TWSE",
-                        "industry": "塑膠",
-                        "entry_date": "2026-08-10",
-                        "entry_price": 21.6,
-                        "return": 4.398144616021043
+                        "industry": "紡織",
+                        "entry_date": "2026-07-07",
+                        "entry_price": 340.5,
+                        "return": 16.44640234948605
                     },
                     {
-                        "code": "2516",
-                        "name": "新建",
+                        "code": "6152",
+                        "name": "百一",
+                        "exchange": "TWSE",
+                        "industry": "通訊網路",
+                        "entry_date": "2026-09-09",
+                        "entry_price": 14.75,
+                        "return": 15.932205976065944
+                    },
+                    {
+                        "code": "6885",
+                        "name": "全福生技",
+                        "exchange": "TWSE",
+                        "industry": "生技",
+                        "entry_date": "2026-08-26",
+                        "entry_price": 22.95,
+                        "return": 15.90414109572866
+                    },
+                    {
+                        "code": "2413",
+                        "name": "環科",
+                        "exchange": "TWSE",
+                        "industry": "電子零組件",
+                        "entry_date": "2026-09-04",
+                        "entry_price": 45.8,
+                        "return": 15.065503849212785
+                    },
+                    {
+                        "code": "4105",
+                        "name": "東洋",
+                        "exchange": "TPEX",
+                        "industry": "櫃生技",
+                        "entry_date": "2026-10-07",
+                        "entry_price": 80.3,
+                        "return": 10.958902209366247
+                    },
+                    {
+                        "code": "5516",
+                        "name": "雙喜",
+                        "exchange": "TPEX",
+                        "industry": "櫃營建",
+                        "entry_date": "2026-08-03",
+                        "entry_price": 11.9,
+                        "return": 10.924368145085179
+                    },
+                    {
+                        "code": "1232",
+                        "name": "大統益",
+                        "exchange": "TWSE",
+                        "industry": "食品",
+                        "entry_date": "2026-07-16",
+                        "entry_price": 162.0,
+                        "return": 10.185185185185185
+                    },
+                    {
+                        "code": "2597",
+                        "name": "潤弘",
                         "exchange": "TWSE",
                         "industry": "營建",
                         "entry_date": "2026-09-09",
-                        "entry_price": 14.6,
-                        "return": 4.109587734692719
+                        "entry_price": 175.0,
+                        "return": 10.0
                     },
                     {
                         "code": "4155",
@@ -2557,16 +2496,34 @@
                         "industry": "生技",
                         "entry_date": "2026-10-21",
                         "entry_price": 17.2,
-                        "return": 2.9069811798805456
+                        "return": 7.8488327736078345
                     },
                     {
-                        "code": "2610",
-                        "name": "華航",
+                        "code": "1323",
+                        "name": "永裕",
                         "exchange": "TWSE",
-                        "industry": "航運",
-                        "entry_date": "2026-10-16",
-                        "entry_price": 21.05,
-                        "return": 2.1377672209026097
+                        "industry": "塑膠",
+                        "entry_date": "2026-08-10",
+                        "entry_price": 21.6,
+                        "return": 5.555552023428451
+                    },
+                    {
+                        "code": "2516",
+                        "name": "新建",
+                        "exchange": "TWSE",
+                        "industry": "營建",
+                        "entry_date": "2026-09-09",
+                        "entry_price": 14.6,
+                        "return": 4.794521854348381
+                    },
+                    {
+                        "code": "6561",
+                        "name": "是方",
+                        "exchange": "TPEX",
+                        "industry": "櫃通訊網路",
+                        "entry_date": "2026-10-29",
+                        "entry_price": 341.0,
+                        "return": 4.252199413489736
                     },
                     {
                         "code": "2031",
@@ -2575,16 +2532,7 @@
                         "industry": "鋼鐵",
                         "entry_date": "2026-08-06",
                         "entry_price": 40.95,
-                        "return": 2.075700212602061
-                    },
-                    {
-                        "code": "2029",
-                        "name": "盛餘",
-                        "exchange": "TWSE",
-                        "industry": "鋼鐵",
-                        "entry_date": "2026-08-10",
-                        "entry_price": 21.2,
-                        "return": 1.1792488817898765
+                        "return": 3.907202044103893
                     },
                     {
                         "code": "6670",
@@ -2593,52 +2541,16 @@
                         "industry": "運動休閒",
                         "entry_date": "2026-08-27",
                         "entry_price": 277.5,
-                        "return": 0.7207207207207207
+                        "return": 3.783783783783784
                     },
                     {
-                        "code": "2852",
-                        "name": "第一保",
+                        "code": "2610",
+                        "name": "華航",
                         "exchange": "TWSE",
-                        "industry": "金融業",
-                        "entry_date": "2026-07-31",
-                        "entry_price": 27.0,
-                        "return": 0.3703717832212095
-                    },
-                    {
-                        "code": "1731",
-                        "name": "美吾華",
-                        "exchange": "TWSE",
-                        "industry": "生技",
-                        "entry_date": "2026-08-21",
-                        "entry_price": 21.2,
-                        "return": 3.5987710086582204e-06
-                    },
-                    {
-                        "code": "2107",
-                        "name": "厚生",
-                        "exchange": "TWSE",
-                        "industry": "橡膠",
-                        "entry_date": "2026-08-21",
-                        "entry_price": 26.75,
-                        "return": -0.18691303574036217
-                    },
-                    {
-                        "code": "1817",
-                        "name": "凱撒衛",
-                        "exchange": "TWSE",
-                        "industry": "玻璃",
-                        "entry_date": "2026-11-17",
-                        "entry_price": 40.7,
-                        "return": -1.597053471595715
-                    },
-                    {
-                        "code": "3705",
-                        "name": "永信",
-                        "exchange": "TWSE",
-                        "industry": "生技",
-                        "entry_date": "2026-09-18",
-                        "entry_price": 57.4,
-                        "return": -2.090591005331961
+                        "industry": "航運",
+                        "entry_date": "2026-10-16",
+                        "entry_price": 21.05,
+                        "return": 2.8503544823290863
                     },
                     {
                         "code": "5465",
@@ -2647,7 +2559,61 @@
                         "industry": "櫃電腦週邊",
                         "entry_date": "2026-09-18",
                         "entry_price": 26.7,
-                        "return": -2.621722846441945
+                        "return": 2.434458357564522
+                    },
+                    {
+                        "code": "1731",
+                        "name": "美吾華",
+                        "exchange": "TWSE",
+                        "industry": "生技",
+                        "entry_date": "2026-08-21",
+                        "entry_price": 21.2,
+                        "return": 1.4150943396226447
+                    },
+                    {
+                        "code": "2852",
+                        "name": "第一保",
+                        "exchange": "TWSE",
+                        "industry": "金融業",
+                        "entry_date": "2026-07-31",
+                        "entry_price": 27.0,
+                        "return": 1.2962977091471353
+                    },
+                    {
+                        "code": "2029",
+                        "name": "盛餘",
+                        "exchange": "TWSE",
+                        "industry": "鋼鐵",
+                        "entry_date": "2026-08-10",
+                        "entry_price": 21.2,
+                        "return": 0.943394427029595
+                    },
+                    {
+                        "code": "2107",
+                        "name": "厚生",
+                        "exchange": "TWSE",
+                        "industry": "橡膠",
+                        "entry_date": "2026-08-21",
+                        "entry_price": 26.75,
+                        "return": 0.37383320175598717
+                    },
+                    {
+                        "code": "1817",
+                        "name": "凱撒衛",
+                        "exchange": "TWSE",
+                        "industry": "玻璃",
+                        "entry_date": "2026-11-17",
+                        "entry_price": 40.7,
+                        "return": -1.3513476022631365
+                    },
+                    {
+                        "code": "6689",
+                        "name": "伊雲谷",
+                        "exchange": "TWSE",
+                        "industry": "數位雲端",
+                        "entry_date": "2026-09-11",
+                        "entry_price": 64.1,
+                        "return": -1.5600647829624035
                     },
                     {
                         "code": "4737",
@@ -2656,70 +2622,16 @@
                         "industry": "生技",
                         "entry_date": "2026-09-16",
                         "entry_price": 59.7,
-                        "return": -2.680069557586112
+                        "return": -2.3450599044211993
                     },
                     {
-                        "code": "2020",
-                        "name": "美亞",
-                        "exchange": "TWSE",
-                        "industry": "鋼鐵",
-                        "entry_date": "2026-09-24",
-                        "entry_price": 22.1,
-                        "return": -2.714932126696839
-                    },
-                    {
-                        "code": "5609",
-                        "name": "中菲行",
-                        "exchange": "TPEX",
-                        "industry": "櫃航運",
-                        "entry_date": "2026-08-21",
-                        "entry_price": 79.4,
-                        "return": -3.904278272345331
-                    },
-                    {
-                        "code": "6023",
-                        "name": "元大期",
-                        "exchange": "TPEX",
-                        "industry": "櫃金融",
-                        "entry_date": "2026-08-31",
-                        "entry_price": 87.1,
-                        "return": -4.362797873986432
-                    },
-                    {
-                        "code": "9925",
-                        "name": "新保",
-                        "exchange": "TWSE",
-                        "industry": "其他",
-                        "entry_date": "2026-07-09",
-                        "entry_price": 41.3,
-                        "return": -4.479417038887516
-                    },
-                    {
-                        "code": "4104",
-                        "name": "佳醫",
+                        "code": "3705",
+                        "name": "永信",
                         "exchange": "TWSE",
                         "industry": "生技",
-                        "entry_date": "2026-09-10",
-                        "entry_price": 72.8,
-                        "return": -5.2197802197802154
-                    },
-                    {
-                        "code": "6136",
-                        "name": "富爾特",
-                        "exchange": "TWSE",
-                        "industry": "通訊網路",
-                        "entry_date": "2026-08-10",
-                        "entry_price": 25.25,
-                        "return": -5.34653616423654
-                    },
-                    {
-                        "code": "2636",
-                        "name": "台驊控股",
-                        "exchange": "TWSE",
-                        "industry": "航運",
-                        "entry_date": "2026-07-03",
-                        "entry_price": 71.3,
-                        "return": -5.4698435822175195
+                        "entry_date": "2026-09-18",
+                        "entry_price": 57.4,
+                        "return": -2.4390243902439
                     },
                     {
                         "code": "8213",
@@ -2728,7 +2640,106 @@
                         "industry": "電子零組件",
                         "entry_date": "2026-09-30",
                         "entry_price": 34.5,
-                        "return": -5.652176124462183
+                        "return": -2.6087000750113223
+                    },
+                    {
+                        "code": "6596",
+                        "name": "寬宏藝術",
+                        "exchange": "TPEX",
+                        "industry": "櫃文化創意",
+                        "entry_date": "2026-11-27",
+                        "entry_price": 95.6,
+                        "return": -2.7196652719665213
+                    },
+                    {
+                        "code": "2020",
+                        "name": "美亞",
+                        "exchange": "TWSE",
+                        "industry": "鋼鐵",
+                        "entry_date": "2026-09-24",
+                        "entry_price": 22.1,
+                        "return": -2.9411730183735214
+                    },
+                    {
+                        "code": "6023",
+                        "name": "元大期",
+                        "exchange": "TPEX",
+                        "industry": "櫃金融",
+                        "entry_date": "2026-08-31",
+                        "entry_price": 87.1,
+                        "return": -3.6739362504260487
+                    },
+                    {
+                        "code": "5609",
+                        "name": "中菲行",
+                        "exchange": "TPEX",
+                        "industry": "櫃航運",
+                        "entry_date": "2026-08-21",
+                        "entry_price": 79.4,
+                        "return": -3.7783356097243064
+                    },
+                    {
+                        "code": "2636",
+                        "name": "台驊控股",
+                        "exchange": "TWSE",
+                        "industry": "航運",
+                        "entry_date": "2026-07-03",
+                        "entry_price": 71.3,
+                        "return": -3.786818409367326
+                    },
+                    {
+                        "code": "6136",
+                        "name": "富爾特",
+                        "exchange": "TWSE",
+                        "industry": "通訊網路",
+                        "entry_date": "2026-08-10",
+                        "entry_price": 25.25,
+                        "return": -3.9603960396039604
+                    },
+                    {
+                        "code": "2611",
+                        "name": "志信",
+                        "exchange": "TWSE",
+                        "industry": "航運",
+                        "entry_date": "2026-07-03",
+                        "entry_price": 14.3,
+                        "return": -4.545457213075016
+                    },
+                    {
+                        "code": "4419",
+                        "name": "皇家美食",
+                        "exchange": "TPEX",
+                        "industry": "櫃觀光餐旅",
+                        "entry_date": "2026-09-30",
+                        "entry_price": 50.2,
+                        "return": -4.780878013823617
+                    },
+                    {
+                        "code": "9925",
+                        "name": "新保",
+                        "exchange": "TWSE",
+                        "industry": "其他",
+                        "entry_date": "2026-07-09",
+                        "entry_price": 41.3,
+                        "return": -4.842616859417555
+                    },
+                    {
+                        "code": "4104",
+                        "name": "佳醫",
+                        "exchange": "TWSE",
+                        "industry": "生技",
+                        "entry_date": "2026-09-10",
+                        "entry_price": 72.8,
+                        "return": -5.357140761155345
+                    },
+                    {
+                        "code": "2612",
+                        "name": "中航",
+                        "exchange": "TWSE",
+                        "industry": "航運",
+                        "entry_date": "2026-08-05",
+                        "entry_price": 54.9,
+                        "return": -5.464478094938237
                     },
                     {
                         "code": "1742",
@@ -2749,31 +2760,13 @@
                         "return": -5.771495877502951
                     },
                     {
-                        "code": "4419",
-                        "name": "皇家美食",
-                        "exchange": "TPEX",
-                        "industry": "櫃觀光餐旅",
-                        "entry_date": "2026-09-30",
-                        "entry_price": 50.2,
-                        "return": -5.976094097730178
-                    },
-                    {
-                        "code": "2611",
-                        "name": "志信",
-                        "exchange": "TWSE",
-                        "industry": "航運",
-                        "entry_date": "2026-07-03",
-                        "entry_price": 14.3,
-                        "return": -6.293708961326764
-                    },
-                    {
                         "code": "2727",
                         "name": "王品",
                         "exchange": "TWSE",
                         "industry": "觀光餐旅",
                         "entry_date": "2026-08-07",
                         "entry_price": 236.0,
-                        "return": -6.779661016949152
+                        "return": -6.3559322033898304
                     },
                     {
                         "code": "2753",
@@ -2782,106 +2775,7 @@
                         "industry": "觀光餐旅",
                         "entry_date": "2026-10-01",
                         "entry_price": 183.5,
-                        "return": -6.811989100817439
-                    },
-                    {
-                        "code": "2612",
-                        "name": "中航",
-                        "exchange": "TWSE",
-                        "industry": "航運",
-                        "entry_date": "2026-08-05",
-                        "entry_price": 54.9,
-                        "return": -7.285971719710551
-                    },
-                    {
-                        "code": "6021",
-                        "name": "美好證",
-                        "exchange": "TPEX",
-                        "industry": "櫃金融",
-                        "entry_date": "2026-09-08",
-                        "entry_price": 42.5,
-                        "return": -7.764704087201286
-                    },
-                    {
-                        "code": "2065",
-                        "name": "世豐",
-                        "exchange": "TPEX",
-                        "industry": "櫃鋼鐵",
-                        "entry_date": "2026-08-10",
-                        "entry_price": 35.25,
-                        "return": -8.652480105136304
-                    },
-                    {
-                        "code": "6689",
-                        "name": "伊雲谷",
-                        "exchange": "TWSE",
-                        "industry": "數位雲端",
-                        "entry_date": "2026-09-11",
-                        "entry_price": 64.1,
-                        "return": -8.736349453978152
-                    },
-                    {
-                        "code": "2707",
-                        "name": "晶華",
-                        "exchange": "TWSE",
-                        "industry": "觀光餐旅",
-                        "entry_date": "2026-10-15",
-                        "entry_price": 178.5,
-                        "return": -9.243697478991598
-                    },
-                    {
-                        "code": "4116",
-                        "name": "明基醫",
-                        "exchange": "TPEX",
-                        "industry": "櫃生技",
-                        "entry_date": "2026-10-30",
-                        "entry_price": 44.2,
-                        "return": -9.389141997600579
-                    },
-                    {
-                        "code": "1321",
-                        "name": "大洋",
-                        "exchange": "TWSE",
-                        "industry": "塑膠",
-                        "entry_date": "2026-10-14",
-                        "entry_price": 35.4,
-                        "return": -10.16949368061992
-                    },
-                    {
-                        "code": "2906",
-                        "name": "高林",
-                        "exchange": "TWSE",
-                        "industry": "貿易百貨",
-                        "entry_date": "2026-10-08",
-                        "entry_price": 14.1,
-                        "return": -10.283690648721462
-                    },
-                    {
-                        "code": "5312",
-                        "name": "寶島科",
-                        "exchange": "TPEX",
-                        "industry": "櫃生技",
-                        "entry_date": "2026-07-23",
-                        "entry_price": 100.0,
-                        "return": -10.400001525878906
-                    },
-                    {
-                        "code": "1532",
-                        "name": "勤美",
-                        "exchange": "TWSE",
-                        "industry": "電機機械",
-                        "entry_date": "2026-10-27",
-                        "entry_price": 22.8,
-                        "return": -10.526317462586523
-                    },
-                    {
-                        "code": "1558",
-                        "name": "伸興",
-                        "exchange": "TWSE",
-                        "industry": "電機機械",
-                        "entry_date": "2026-11-06",
-                        "entry_price": 113.0,
-                        "return": -10.619469026548673
+                        "return": -6.539509536784741
                     },
                     {
                         "code": "5210",
@@ -2890,16 +2784,61 @@
                         "industry": "櫃資訊服務",
                         "entry_date": "2026-09-10",
                         "entry_price": 29.65,
-                        "return": -10.62394603709949
+                        "return": -7.419896246409935
                     },
                     {
-                        "code": "2535",
-                        "name": "達欣工",
+                        "code": "4116",
+                        "name": "明基醫",
+                        "exchange": "TPEX",
+                        "industry": "櫃生技",
+                        "entry_date": "2026-10-30",
+                        "entry_price": 44.2,
+                        "return": -7.466059896201576
+                    },
+                    {
+                        "code": "6021",
+                        "name": "美好證",
+                        "exchange": "TPEX",
+                        "industry": "櫃金融",
+                        "entry_date": "2026-09-08",
+                        "entry_price": 42.5,
+                        "return": -8.352939381318935
+                    },
+                    {
+                        "code": "2065",
+                        "name": "世豐",
+                        "exchange": "TPEX",
+                        "industry": "櫃鋼鐵",
+                        "entry_date": "2026-08-10",
+                        "entry_price": 35.25,
+                        "return": -8.368796490608378
+                    },
+                    {
+                        "code": "2707",
+                        "name": "晶華",
                         "exchange": "TWSE",
-                        "industry": "營建",
-                        "entry_date": "2026-10-27",
-                        "entry_price": 93.0,
-                        "return": -10.967738654023858
+                        "industry": "觀光餐旅",
+                        "entry_date": "2026-10-15",
+                        "entry_price": 178.5,
+                        "return": -8.683473389355742
+                    },
+                    {
+                        "code": "1321",
+                        "name": "大洋",
+                        "exchange": "TWSE",
+                        "industry": "塑膠",
+                        "entry_date": "2026-10-14",
+                        "entry_price": 35.4,
+                        "return": -8.757064302088848
+                    },
+                    {
+                        "code": "2906",
+                        "name": "高林",
+                        "exchange": "TWSE",
+                        "industry": "貿易百貨",
+                        "entry_date": "2026-10-08",
+                        "entry_price": 14.1,
+                        "return": -9.57446808510638
                     },
                     {
                         "code": "5016",
@@ -2908,7 +2847,43 @@
                         "industry": "櫃鋼鐵",
                         "entry_date": "2026-10-01",
                         "entry_price": 28.1,
-                        "return": -11.20996169772437
+                        "return": -9.60854228281042
+                    },
+                    {
+                        "code": "1558",
+                        "name": "伸興",
+                        "exchange": "TWSE",
+                        "industry": "電機機械",
+                        "entry_date": "2026-11-06",
+                        "entry_price": 113.0,
+                        "return": -9.734513274336283
+                    },
+                    {
+                        "code": "1532",
+                        "name": "勤美",
+                        "exchange": "TWSE",
+                        "industry": "電機機械",
+                        "entry_date": "2026-10-27",
+                        "entry_price": 22.8,
+                        "return": -10.087719298245617
+                    },
+                    {
+                        "code": "5312",
+                        "name": "寶島科",
+                        "exchange": "TPEX",
+                        "industry": "櫃生技",
+                        "entry_date": "2026-07-23",
+                        "entry_price": 100.0,
+                        "return": -10.099998474121094
+                    },
+                    {
+                        "code": "2535",
+                        "name": "達欣工",
+                        "exchange": "TWSE",
+                        "industry": "營建",
+                        "entry_date": "2026-10-27",
+                        "entry_price": 93.0,
+                        "return": -10.430104245421706
                     },
                     {
                         "code": "8341",
@@ -2917,16 +2892,7 @@
                         "industry": "綠能環保",
                         "entry_date": "2026-10-27",
                         "entry_price": 78.5,
-                        "return": -11.210194970392118
-                    },
-                    {
-                        "code": "4506",
-                        "name": "崇友",
-                        "exchange": "TPEX",
-                        "industry": "櫃電機",
-                        "entry_date": "2026-07-21",
-                        "entry_price": 125.0,
-                        "return": -11.600000000000001
+                        "return": -10.573252295232882
                     },
                     {
                         "code": "2617",
@@ -2935,7 +2901,25 @@
                         "industry": "航運",
                         "entry_date": "2026-07-03",
                         "entry_price": 30.5,
-                        "return": -12.622952070392547
+                        "return": -11.311477911276896
+                    },
+                    {
+                        "code": "4506",
+                        "name": "崇友",
+                        "exchange": "TPEX",
+                        "industry": "櫃電機",
+                        "entry_date": "2026-07-21",
+                        "entry_price": 125.0,
+                        "return": -12.0
+                    },
+                    {
+                        "code": "1604",
+                        "name": "聲寶",
+                        "exchange": "TWSE",
+                        "industry": "電器電纜",
+                        "entry_date": "2026-10-08",
+                        "entry_price": 23.65,
+                        "return": -12.896404306681914
                     },
                     {
                         "code": "4207",
@@ -2945,15 +2929,6 @@
                         "entry_date": "2026-07-03",
                         "entry_price": 20.0,
                         "return": -13.249998092651365
-                    },
-                    {
-                        "code": "1604",
-                        "name": "聲寶",
-                        "exchange": "TWSE",
-                        "industry": "電器電纜",
-                        "entry_date": "2026-10-08",
-                        "entry_price": 23.65,
-                        "return": -13.53065216516087
                     },
                     {
                         "code": "4401",
@@ -4135,6 +4110,15 @@
                         "return": -15.0
                     },
                     {
+                        "code": "6870",
+                        "name": "騰雲",
+                        "exchange": "TPEX",
+                        "industry": "櫃電子商務",
+                        "entry_date": "2026-09-02",
+                        "entry_price": 292.0,
+                        "return": -15.0
+                    },
+                    {
                         "code": "4974",
                         "name": "亞泰",
                         "exchange": "TPEX",
@@ -5179,6 +5163,15 @@
                         "return": -15.0
                     },
                     {
+                        "code": "5228",
+                        "name": "鈺鎧",
+                        "exchange": "TPEX",
+                        "industry": "櫃電子零組件",
+                        "entry_date": "2026-10-02",
+                        "entry_price": 48.05,
+                        "return": -15.0
+                    },
+                    {
                         "code": "5426",
                         "name": "振發",
                         "exchange": "TPEX",
@@ -5188,12 +5181,12 @@
                         "return": -15.0
                     },
                     {
-                        "code": "5228",
-                        "name": "鈺鎧",
+                        "code": "4716",
+                        "name": "大立",
                         "exchange": "TPEX",
-                        "industry": "櫃電子零組件",
+                        "industry": "櫃化學",
                         "entry_date": "2026-10-02",
-                        "entry_price": 48.05,
+                        "entry_price": 18.95,
                         "return": -15.0
                     },
                     {
@@ -5215,12 +5208,12 @@
                         "return": -15.0
                     },
                     {
-                        "code": "4716",
-                        "name": "大立",
-                        "exchange": "TPEX",
-                        "industry": "櫃化學",
+                        "code": "6909",
+                        "name": "創控",
+                        "exchange": "TWSE",
+                        "industry": "半導體",
                         "entry_date": "2026-10-02",
-                        "entry_price": 18.95,
+                        "entry_price": 44.35,
                         "return": -15.0
                     },
                     {
@@ -5233,12 +5226,12 @@
                         "return": -15.0
                     },
                     {
-                        "code": "6909",
-                        "name": "創控",
+                        "code": "4720",
+                        "name": "德淵",
                         "exchange": "TWSE",
-                        "industry": "半導體",
+                        "industry": "化學",
                         "entry_date": "2026-10-02",
-                        "entry_price": 44.35,
+                        "entry_price": 20.95,
                         "return": -15.0
                     },
                     {
@@ -5251,12 +5244,12 @@
                         "return": -15.0
                     },
                     {
-                        "code": "4720",
-                        "name": "德淵",
-                        "exchange": "TWSE",
-                        "industry": "化學",
+                        "code": "6821",
+                        "name": "聯寶",
+                        "exchange": "TPEX",
+                        "industry": "櫃電子零組件",
                         "entry_date": "2026-10-02",
-                        "entry_price": 20.95,
+                        "entry_price": 46.45,
                         "return": -15.0
                     },
                     {
@@ -5275,15 +5268,6 @@
                         "industry": "櫃半導體",
                         "entry_date": "2026-10-02",
                         "entry_price": 120.0,
-                        "return": -15.0
-                    },
-                    {
-                        "code": "6821",
-                        "name": "聯寶",
-                        "exchange": "TPEX",
-                        "industry": "櫃電子零組件",
-                        "entry_date": "2026-10-02",
-                        "entry_price": 46.45,
                         "return": -15.0
                     },
                     {
@@ -5314,12 +5298,12 @@
                         "return": -15.0
                     },
                     {
-                        "code": "6190",
-                        "name": "萬泰科",
+                        "code": "6419",
+                        "name": "京晨科",
                         "exchange": "TPEX",
-                        "industry": "櫃通訊網路",
+                        "industry": "櫃光電",
                         "entry_date": "2026-10-05",
-                        "entry_price": 77.4,
+                        "entry_price": 171.5,
                         "return": -15.0
                     },
                     {
@@ -5329,6 +5313,15 @@
                         "industry": "櫃資訊服務",
                         "entry_date": "2026-10-05",
                         "entry_price": 43.4,
+                        "return": -15.0
+                    },
+                    {
+                        "code": "6190",
+                        "name": "萬泰科",
+                        "exchange": "TPEX",
+                        "industry": "櫃通訊網路",
+                        "entry_date": "2026-10-05",
+                        "entry_price": 77.4,
                         "return": -15.0
                     },
                     {
@@ -5350,6 +5343,15 @@
                         "return": -15.0
                     },
                     {
+                        "code": "3597",
+                        "name": "映興",
+                        "exchange": "TPEX",
+                        "industry": "櫃電子零組件",
+                        "entry_date": "2026-10-05",
+                        "entry_price": 30.45,
+                        "return": -15.0
+                    },
+                    {
                         "code": "3587",
                         "name": "閎康",
                         "exchange": "TPEX",
@@ -5368,21 +5370,21 @@
                         "return": -15.0
                     },
                     {
-                        "code": "3597",
-                        "name": "映興",
+                        "code": "7723",
+                        "name": "築間",
                         "exchange": "TPEX",
-                        "industry": "櫃電子零組件",
-                        "entry_date": "2026-10-05",
-                        "entry_price": 30.45,
+                        "industry": "櫃觀光餐旅",
+                        "entry_date": "2026-10-06",
+                        "entry_price": 19.85,
                         "return": -15.0
                     },
                     {
-                        "code": "6419",
-                        "name": "京晨科",
+                        "code": "6156",
+                        "name": "松上",
                         "exchange": "TPEX",
-                        "industry": "櫃光電",
-                        "entry_date": "2026-10-05",
-                        "entry_price": 171.5,
+                        "industry": "櫃電子零組件",
+                        "entry_date": "2026-10-06",
+                        "entry_price": 23.9,
                         "return": -15.0
                     },
                     {
@@ -5467,57 +5469,12 @@
                         "return": -15.0
                     },
                     {
-                        "code": "7723",
-                        "name": "築間",
-                        "exchange": "TPEX",
-                        "industry": "櫃觀光餐旅",
-                        "entry_date": "2026-10-06",
-                        "entry_price": 19.85,
-                        "return": -15.0
-                    },
-                    {
-                        "code": "6156",
-                        "name": "松上",
-                        "exchange": "TPEX",
-                        "industry": "櫃電子零組件",
-                        "entry_date": "2026-10-06",
-                        "entry_price": 23.9,
-                        "return": -15.0
-                    },
-                    {
                         "code": "1608",
                         "name": "華榮",
                         "exchange": "TWSE",
                         "industry": "電器電纜",
                         "entry_date": "2026-10-07",
                         "entry_price": 37.05,
-                        "return": -15.0
-                    },
-                    {
-                        "code": "6216",
-                        "name": "居易",
-                        "exchange": "TWSE",
-                        "industry": "通訊網路",
-                        "entry_date": "2026-10-07",
-                        "entry_price": 21.25,
-                        "return": -15.0
-                    },
-                    {
-                        "code": "4167",
-                        "name": "松瑞藥",
-                        "exchange": "TPEX",
-                        "industry": "櫃生技",
-                        "entry_date": "2026-10-07",
-                        "entry_price": 20.45,
-                        "return": -15.0
-                    },
-                    {
-                        "code": "4543",
-                        "name": "萬在",
-                        "exchange": "TPEX",
-                        "industry": "櫃電機",
-                        "entry_date": "2026-10-07",
-                        "entry_price": 32.75,
                         "return": -15.0
                     },
                     {
@@ -5539,12 +5496,30 @@
                         "return": -15.0
                     },
                     {
-                        "code": "3672",
-                        "name": "康聯訊",
+                        "code": "4167",
+                        "name": "松瑞藥",
                         "exchange": "TPEX",
-                        "industry": "櫃通訊網路",
+                        "industry": "櫃生技",
                         "entry_date": "2026-10-07",
-                        "entry_price": 12.85,
+                        "entry_price": 20.45,
+                        "return": -15.0
+                    },
+                    {
+                        "code": "4543",
+                        "name": "萬在",
+                        "exchange": "TPEX",
+                        "industry": "櫃電機",
+                        "entry_date": "2026-10-07",
+                        "entry_price": 32.75,
+                        "return": -15.0
+                    },
+                    {
+                        "code": "9929",
+                        "name": "秋雨",
+                        "exchange": "TWSE",
+                        "industry": "其他",
+                        "entry_date": "2026-10-07",
+                        "entry_price": 12.55,
                         "return": -15.0
                     },
                     {
@@ -5566,12 +5541,21 @@
                         "return": -15.0
                     },
                     {
-                        "code": "9929",
-                        "name": "秋雨",
+                        "code": "6216",
+                        "name": "居易",
                         "exchange": "TWSE",
-                        "industry": "其他",
+                        "industry": "通訊網路",
                         "entry_date": "2026-10-07",
-                        "entry_price": 12.55,
+                        "entry_price": 21.25,
+                        "return": -15.0
+                    },
+                    {
+                        "code": "3672",
+                        "name": "康聯訊",
+                        "exchange": "TPEX",
+                        "industry": "櫃通訊網路",
+                        "entry_date": "2026-10-07",
+                        "entry_price": 12.85,
                         "return": -15.0
                     },
                     {
@@ -5584,12 +5568,12 @@
                         "return": -15.0
                     },
                     {
-                        "code": "3373",
-                        "name": "熱映",
-                        "exchange": "TPEX",
-                        "industry": "櫃其他電子",
+                        "code": "1524",
+                        "name": "耿鼎",
+                        "exchange": "TWSE",
+                        "industry": "汽車",
                         "entry_date": "2026-10-08",
-                        "entry_price": 18.5,
+                        "entry_price": 26.95,
                         "return": -15.0
                     },
                     {
@@ -5665,21 +5649,21 @@
                         "return": -15.0
                     },
                     {
+                        "code": "3373",
+                        "name": "熱映",
+                        "exchange": "TPEX",
+                        "industry": "櫃其他電子",
+                        "entry_date": "2026-10-08",
+                        "entry_price": 18.5,
+                        "return": -15.0
+                    },
+                    {
                         "code": "8068",
                         "name": "全達",
                         "exchange": "TPEX",
                         "industry": "櫃電子通路",
                         "entry_date": "2026-10-08",
                         "entry_price": 18.75,
-                        "return": -15.0
-                    },
-                    {
-                        "code": "1524",
-                        "name": "耿鼎",
-                        "exchange": "TWSE",
-                        "industry": "汽車",
-                        "entry_date": "2026-10-08",
-                        "entry_price": 26.95,
                         "return": -15.0
                     },
                     {
@@ -5692,12 +5676,12 @@
                         "return": -15.0
                     },
                     {
-                        "code": "3713",
-                        "name": "新晶投控",
-                        "exchange": "TPEX",
-                        "industry": "櫃綠能環保",
+                        "code": "1563",
+                        "name": "巧新",
+                        "exchange": "TWSE",
+                        "industry": "汽車",
                         "entry_date": "2026-10-12",
-                        "entry_price": 16.3,
+                        "entry_price": 87.2,
                         "return": -15.0
                     },
                     {
@@ -5737,21 +5721,12 @@
                         "return": -15.0
                     },
                     {
-                        "code": "1563",
-                        "name": "巧新",
-                        "exchange": "TWSE",
-                        "industry": "汽車",
-                        "entry_date": "2026-10-12",
-                        "entry_price": 87.2,
-                        "return": -15.0
-                    },
-                    {
-                        "code": "6185",
-                        "name": "幃翔",
+                        "code": "3276",
+                        "name": "宇環",
                         "exchange": "TPEX",
                         "industry": "櫃電子零組件",
                         "entry_date": "2026-10-12",
-                        "entry_price": 13.5,
+                        "entry_price": 15.45,
                         "return": -15.0
                     },
                     {
@@ -5764,21 +5739,30 @@
                         "return": -15.0
                     },
                     {
+                        "code": "6185",
+                        "name": "幃翔",
+                        "exchange": "TPEX",
+                        "industry": "櫃電子零組件",
+                        "entry_date": "2026-10-12",
+                        "entry_price": 13.5,
+                        "return": -15.0
+                    },
+                    {
+                        "code": "3713",
+                        "name": "新晶投控",
+                        "exchange": "TPEX",
+                        "industry": "櫃綠能環保",
+                        "entry_date": "2026-10-12",
+                        "entry_price": 16.3,
+                        "return": -15.0
+                    },
+                    {
                         "code": "6261",
                         "name": "久元",
                         "exchange": "TPEX",
                         "industry": "櫃半導體",
                         "entry_date": "2026-10-12",
                         "entry_price": 84.0,
-                        "return": -15.0
-                    },
-                    {
-                        "code": "3276",
-                        "name": "宇環",
-                        "exchange": "TPEX",
-                        "industry": "櫃電子零組件",
-                        "entry_date": "2026-10-12",
-                        "entry_price": 15.45,
                         "return": -15.0
                     },
                     {
@@ -5800,6 +5784,15 @@
                         "return": -15.0
                     },
                     {
+                        "code": "3090",
+                        "name": "日電貿",
+                        "exchange": "TWSE",
+                        "industry": "電子零組件",
+                        "entry_date": "2026-10-14",
+                        "entry_price": 183.5,
+                        "return": -15.0
+                    },
+                    {
                         "code": "6903",
                         "name": "巨漢",
                         "exchange": "TPEX",
@@ -5818,12 +5811,12 @@
                         "return": -15.0
                     },
                     {
-                        "code": "3090",
-                        "name": "日電貿",
+                        "code": "1516",
+                        "name": "川飛",
                         "exchange": "TWSE",
-                        "industry": "電子零組件",
-                        "entry_date": "2026-10-14",
-                        "entry_price": 183.5,
+                        "industry": "其他",
+                        "entry_date": "2026-10-15",
+                        "entry_price": 24.73,
                         "return": -15.0
                     },
                     {
@@ -5836,12 +5829,12 @@
                         "return": -15.0
                     },
                     {
-                        "code": "1516",
-                        "name": "川飛",
+                        "code": "3305",
+                        "name": "昇貿",
                         "exchange": "TWSE",
-                        "industry": "其他",
-                        "entry_date": "2026-10-15",
-                        "entry_price": 24.73,
+                        "industry": "其他電子",
+                        "entry_date": "2026-10-16",
+                        "entry_price": 113.0,
                         "return": -15.0
                     },
                     {
@@ -5854,12 +5847,12 @@
                         "return": -15.0
                     },
                     {
-                        "code": "3305",
-                        "name": "昇貿",
-                        "exchange": "TWSE",
-                        "industry": "其他電子",
-                        "entry_date": "2026-10-16",
-                        "entry_price": 113.0,
+                        "code": "6609",
+                        "name": "瀧澤科",
+                        "exchange": "TPEX",
+                        "industry": "櫃電機",
+                        "entry_date": "2026-10-19",
+                        "entry_price": 43.75,
                         "return": -15.0
                     },
                     {
@@ -5869,15 +5862,6 @@
                         "industry": "綠能環保",
                         "entry_date": "2026-10-19",
                         "entry_price": 125.0,
-                        "return": -15.0
-                    },
-                    {
-                        "code": "6609",
-                        "name": "瀧澤科",
-                        "exchange": "TPEX",
-                        "industry": "櫃電機",
-                        "entry_date": "2026-10-19",
-                        "entry_price": 43.75,
                         "return": -15.0
                     },
                     {
@@ -5935,21 +5919,21 @@
                         "return": -15.0
                     },
                     {
-                        "code": "2211",
-                        "name": "長榮鋼",
-                        "exchange": "TWSE",
-                        "industry": "鋼鐵",
-                        "entry_date": "2026-10-27",
-                        "entry_price": 85.0,
-                        "return": -15.0
-                    },
-                    {
                         "code": "2431",
                         "name": "聯昌",
                         "exchange": "TWSE",
                         "industry": "電子零組件",
                         "entry_date": "2026-10-27",
                         "entry_price": 11.1,
+                        "return": -15.0
+                    },
+                    {
+                        "code": "2211",
+                        "name": "長榮鋼",
+                        "exchange": "TWSE",
+                        "industry": "鋼鐵",
+                        "entry_date": "2026-10-27",
+                        "entry_price": 85.0,
                         "return": -15.0
                     },
                     {
@@ -6087,7 +6071,7 @@
                         "industry": "鋼鐵",
                         "entry_date": "2026-08-07",
                         "entry_price": 17.0,
-                        "return": 307.64707677504595
+                        "return": 332.3529411764706
                     },
                     {
                         "code": "8099",
@@ -6096,16 +6080,16 @@
                         "industry": "櫃資訊服務",
                         "entry_date": "2026-10-13",
                         "entry_price": 62.4,
-                        "return": 189.2628205128205
+                        "return": 190.06410256410254
                     },
                     {
-                        "code": "2468",
-                        "name": "華經",
+                        "code": "7765",
+                        "name": "中華資安",
                         "exchange": "TWSE",
-                        "industry": "資訊服務",
-                        "entry_date": "2026-09-11",
-                        "entry_price": 35.8,
-                        "return": 97.48602499508992
+                        "industry": "數位雲端",
+                        "entry_date": "2026-09-14",
+                        "entry_price": 240.0,
+                        "return": 111.25
                     }
                 ],
                 "bottom_3": [
@@ -6141,45 +6125,6 @@
         }
     },
     "industry_flow": {
-        "2026-12-09": {
-            "無產業分類": -145.01,
-            "塑膠工業": 9.35,
-            "鋼鐵工業": -0.6,
-            "金融保險": -8.12,
-            "電子工業": -238.94,
-            "電子零組件業": -10.01,
-            "運動休閒": 0.99,
-            "食品工業": 0.24,
-            "航運業": -2.43,
-            "其他": 0.66,
-            "電腦及週邊設備業": -12.67,
-            "建材營造": 2.22,
-            "電機機械": -2.02,
-            "通信網路業": -0.53,
-            "汽車工業": -0.52,
-            "光電業": 0.09,
-            "化學生技醫療": -8.19,
-            "橡膠工業": -0.26,
-            "居家生活": 0.08,
-            "電器電纜": -0.83,
-            "生技醫療業": -0.57,
-            "化學工業": -0.02,
-            "貿易百貨": 0.04,
-            "綠能環保": -0.37,
-            "紡織纖維": -4.05,
-            "造紙工業": -0.11,
-            "水泥工業": -1.41,
-            "其他電子業": -2.62,
-            "電子通路業": -1.98,
-            "玻璃陶瓷": -5.27,
-            "半導體業": -4.46,
-            "觀光餐旅": -0.04,
-            "數位雲端": -1.99,
-            "創新板股票": -0.38,
-            "油電燃氣業": -2.38,
-            "資訊服務業": -1.87,
-            "存託憑證": -0.02
-        },
         "2026-12-10": {
             "航運業": 0.07,
             "無產業分類": -81.4,
@@ -6334,155 +6279,48 @@
             "居家生活": 0.04,
             "觀光餐旅": -0.46,
             "貿易百貨": -1.6
+        },
+        "2026-12-17": {
+            "無產業分類": 24.24,
+            "電子工業": 114.92,
+            "航運業": 15.07,
+            "鋼鐵工業": 3.02,
+            "金融保險": -26.86,
+            "電腦及週邊設備業": 13.47,
+            "油電燃氣業": 2.94,
+            "生技醫療業": 11.56,
+            "電機機械": 9.59,
+            "建材營造": 1.53,
+            "綠能環保": 0.43,
+            "紡織纖維": 2.53,
+            "電器電纜": 0.36,
+            "運動休閒": 1.03,
+            "塑膠工業": -1.86,
+            "其他": 1.65,
+            "電子零組件業": -55.2,
+            "化學生技醫療": 0.43,
+            "光電業": 0.16,
+            "汽車工業": 1.86,
+            "電子通路業": 0.66,
+            "半導體業": -11.99,
+            "數位雲端": 3.64,
+            "通信網路業": 0.87,
+            "化學工業": 0.08,
+            "其他電子業": -1.49,
+            "創新板股票": 0.41,
+            "食品工業": -2.6,
+            "資訊服務業": -0.91,
+            "玻璃陶瓷": -1.21,
+            "居家生活": 0.03,
+            "存託憑證": -0.01,
+            "貿易百貨": -2.65,
+            "觀光餐旅": -0.22,
+            "造紙工業": -0.26,
+            "橡膠工業": -0.7,
+            "水泥工業": -2.57
         }
     },
     "industry_flow_adv": {
-        "2026-12-09": {
-            "無產業分類": {
-                "FI": -54.68,
-                "IT": 1.65
-            },
-            "塑膠工業": {
-                "FI": 13.82,
-                "IT": -3.51
-            },
-            "鋼鐵工業": {
-                "FI": -0.81,
-                "IT": 0.2
-            },
-            "金融保險": {
-                "FI": -23.07,
-                "IT": 14.4
-            },
-            "電子工業": {
-                "FI": -228.67,
-                "IT": -1.54
-            },
-            "電子零組件業": {
-                "FI": -8.03,
-                "IT": -2.56
-            },
-            "運動休閒": {
-                "FI": 0.69,
-                "IT": 0.32
-            },
-            "食品工業": {
-                "FI": 0.23,
-                "IT": 0.04
-            },
-            "航運業": {
-                "FI": -4.8,
-                "IT": 2.19
-            },
-            "其他": {
-                "FI": 0.58,
-                "IT": -0.02
-            },
-            "電腦及週邊設備業": {
-                "FI": -18.76,
-                "IT": 4.92
-            },
-            "建材營造": {
-                "FI": 2.31,
-                "IT": -0.02
-            },
-            "電機機械": {
-                "FI": -2.09,
-                "IT": 0.63
-            },
-            "通信網路業": {
-                "FI": -0.52,
-                "IT": 0.0
-            },
-            "汽車工業": {
-                "FI": -0.43,
-                "IT": -0.0
-            },
-            "光電業": {
-                "FI": 0.15,
-                "IT": 0.0
-            },
-            "化學生技醫療": {
-                "FI": -8.21,
-                "IT": 0.2
-            },
-            "橡膠工業": {
-                "FI": -0.27,
-                "IT": -0.0
-            },
-            "居家生活": {
-                "FI": 0.08,
-                "IT": 0.0
-            },
-            "電器電纜": {
-                "FI": -0.68,
-                "IT": -0.01
-            },
-            "生技醫療業": {
-                "FI": -0.47,
-                "IT": -0.05
-            },
-            "化學工業": {
-                "FI": 0.02,
-                "IT": 0.0
-            },
-            "貿易百貨": {
-                "FI": 0.05,
-                "IT": -0.0
-            },
-            "綠能環保": {
-                "FI": -0.31,
-                "IT": -0.0
-            },
-            "紡織纖維": {
-                "FI": -4.24,
-                "IT": 0.34
-            },
-            "造紙工業": {
-                "FI": -0.09,
-                "IT": -0.0
-            },
-            "水泥工業": {
-                "FI": -1.48,
-                "IT": -0.0
-            },
-            "其他電子業": {
-                "FI": 3.04,
-                "IT": -5.69
-            },
-            "電子通路業": {
-                "FI": -2.38,
-                "IT": 0.46
-            },
-            "玻璃陶瓷": {
-                "FI": -5.05,
-                "IT": -0.01
-            },
-            "半導體業": {
-                "FI": -4.46,
-                "IT": 0.5
-            },
-            "數位雲端": {
-                "FI": -2.04,
-                "IT": 0.01
-            },
-            "創新板股票": {
-                "FI": -0.39,
-                "IT": 0.0
-            },
-            "油電燃氣業": {
-                "FI": -2.21,
-                "IT": 0.0
-            },
-            "資訊服務業": {
-                "FI": -2.01,
-                "IT": 0.08
-            },
-            "存託憑證": {
-                "FI": -0.02,
-                "IT": 0.0
-            }
-        },
         "2026-12-10": {
             "航運業": {
                 "FI": -0.5,
@@ -7077,6 +6915,156 @@
             "貿易百貨": {
                 "FI": 0.82,
                 "IT": -2.5
+            }
+        },
+        "2026-12-17": {
+            "無產業分類": {
+                "FI": 25.94,
+                "IT": 4.38
+            },
+            "電子工業": {
+                "FI": -6.47,
+                "IT": 93.48
+            },
+            "航運業": {
+                "FI": 11.55,
+                "IT": 2.22
+            },
+            "鋼鐵工業": {
+                "FI": 1.2,
+                "IT": 1.54
+            },
+            "金融保險": {
+                "FI": 4.44,
+                "IT": -32.52
+            },
+            "電腦及週邊設備業": {
+                "FI": -55.22,
+                "IT": 66.64
+            },
+            "油電燃氣業": {
+                "FI": 0.84,
+                "IT": 1.96
+            },
+            "生技醫療業": {
+                "FI": 11.9,
+                "IT": 0.68
+            },
+            "電機機械": {
+                "FI": 11.86,
+                "IT": -4.53
+            },
+            "建材營造": {
+                "FI": -2.84,
+                "IT": 4.49
+            },
+            "綠能環保": {
+                "FI": 0.35,
+                "IT": 0.02
+            },
+            "紡織纖維": {
+                "FI": 1.01,
+                "IT": 1.15
+            },
+            "電器電纜": {
+                "FI": 0.38,
+                "IT": -0.01
+            },
+            "運動休閒": {
+                "FI": 1.82,
+                "IT": -0.81
+            },
+            "塑膠工業": {
+                "FI": -3.08,
+                "IT": -1.69
+            },
+            "其他": {
+                "FI": 0.18,
+                "IT": 1.56
+            },
+            "電子零組件業": {
+                "FI": -86.15,
+                "IT": 26.59
+            },
+            "化學生技醫療": {
+                "FI": 1.17,
+                "IT": -0.78
+            },
+            "光電業": {
+                "FI": 0.04,
+                "IT": -0.0
+            },
+            "汽車工業": {
+                "FI": 0.93,
+                "IT": 0.9
+            },
+            "電子通路業": {
+                "FI": -11.88,
+                "IT": 12.11
+            },
+            "半導體業": {
+                "FI": -0.89,
+                "IT": -13.77
+            },
+            "數位雲端": {
+                "FI": 3.35,
+                "IT": 0.0
+            },
+            "通信網路業": {
+                "FI": 4.62,
+                "IT": -4.22
+            },
+            "化學工業": {
+                "FI": 0.34,
+                "IT": -0.34
+            },
+            "其他電子業": {
+                "FI": 2.17,
+                "IT": -3.68
+            },
+            "創新板股票": {
+                "FI": 0.41,
+                "IT": 0.0
+            },
+            "食品工業": {
+                "FI": -1.22,
+                "IT": -1.64
+            },
+            "資訊服務業": {
+                "FI": -1.51,
+                "IT": 0.26
+            },
+            "玻璃陶瓷": {
+                "FI": -1.3,
+                "IT": -0.0
+            },
+            "居家生活": {
+                "FI": -0.65,
+                "IT": 0.69
+            },
+            "存託憑證": {
+                "FI": -0.01,
+                "IT": 0.0
+            },
+            "貿易百貨": {
+                "FI": 0.15,
+                "IT": -2.78
+            },
+            "觀光餐旅": {
+                "FI": -0.21,
+                "IT": 0.0
+            },
+            "造紙工業": {
+                "FI": -0.24,
+                "IT": 0.0
+            },
+            "橡膠工業": {
+                "FI": -0.63,
+                "IT": -0.07
+            },
+            "水泥工業": {
+                "FI": -2.6,
+                "IT": 0.02
             }
         }
     }
